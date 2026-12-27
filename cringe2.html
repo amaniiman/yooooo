@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery</title>
+
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #ff69a6;
+        }
+
+        button {
+            background-color: #ff69a6;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff3385;
+            transform: scale(1.1);
+        }
+
+        #gallery {
+            display: none;
+            margin-top: 30px;
+        }
+
+        .photos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .photos img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ffb6d1;
+            transition: 0.3s;
+        }
+
+        .photos img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My Gallery ♡</h1>
+
+    <p>Click the button to see my pictures!</p>
+
+    <button onclick="startGallery()">START ♡</button>
+
+    <div id="gallery">
+        <h2>My Memories 🎀</h2>
+
+        <div class="photos">
+
+            <!-- PASTE GAMBAR KAU KAT SINI -->
+
+            <img src="C:\Users\ain10\OneDrive\Pictures\amani's camera\100_0716.JPG">
+            <img src="image2.jpg">
+            <img src="image3.jpg">
+            <img src="image4.jpg">
+            <img src="image5.jpg">
+
+        </div>
+    </div>
+
+    <script>
+        function startGallery() {
+            document.getElementById("gallery").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
